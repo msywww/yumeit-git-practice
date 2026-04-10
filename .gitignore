@@ -1,0 +1,21 @@
+# コンパイル済みファイル
+*.class
+*.jar
+*.war
+
+# IDE関連
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# OS関連
+.DS_Store
+Thumbs.db
+
+# ビルド成果物
+target/
+build/
+out/
